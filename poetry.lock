@@ -612,14 +612,14 @@ test = ["PyHamcrest", "pytest", "pytest-cov"]
 
 [[package]]
 name = "flake8-rst-docstrings"
-version = "0.4.0"
+version = "0.4.1"
 description = "Python docstring reStructuredText (RST) validator for flake8"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "flake8_rst_docstrings-0.4.0-py3-none-any.whl", hash = "sha256:f0fe9027af48ef84550bd641eedfbd58a35d182014d372dcb0321535e5face3a"},
-    {file = "flake8_rst_docstrings-0.4.0.tar.gz", hash = "sha256:a885cccfac9ff9b1e6d062ac0f8ba79a63fd0cf0fdcf220a5e3d7e6378acc7d0"},
+    {file = "flake8_rst_docstrings-0.4.1-py3-none-any.whl", hash = "sha256:8932afa8efdce2ee9a8a3aff9fac0f7b3723ca1c0f73b510d15992693f9d21ed"},
+    {file = "flake8_rst_docstrings-0.4.1.tar.gz", hash = "sha256:db625cb5bb0b11f9392916d8548874ff7efa41e3e9dd80fd272df6610b499f48"},
 ]
 
 [package.dependencies]
